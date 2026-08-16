@@ -116,14 +116,11 @@ ul { list-style: none; }
   align-items: center;
   gap: 8px;
 }
-.brand-dot {
-  width: 14px; height: 14px;
-  border-radius: 50%;
-  background: var(--grad);
-  display: inline-block;
-  box-shadow: 0 0 0 4px var(--blue-light);
+.brand-logo {
+  height: 42px;
+  width: auto;
+  display: block;
 }
-.brand-accent { color: var(--pink); }
 
 .nav-links {
   display: flex;
